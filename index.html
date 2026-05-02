@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عيد ميلاد سعيد يا جني 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff69b4, #ff1493, #ff8da1, #ff69b4);
+      color: white;
+      text-align: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    .heart { 
+      position: absolute; 
+      font-size: 30px; 
+      animation: float 8s linear infinite;
+      z-index: 1;
+    }
+    h1 {
+      font-size: 4rem;
+      margin: 30px 0 10px;
+      text-shadow: 0 0 25px rgba(255,255,255,0.9);
+    }
+    .subtitle {
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+    }
+    .cake {
+      font-size: 7rem;
+      margin: 20px 0;
+      animation: bounce 1.5s infinite;
+    }
+    .message {
+      font-size: 1.9rem;
+      background: rgba(255,255,255,0.25);
+      padding: 35px;
+      border-radius: 30px;
+      max-width: 750px;
+      margin: 30px auto;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    }
+    button {
+      background: white;
+      color: #ff1493;
+      border: none;
+      padding: 18px 40px;
+      font-size: 1.5rem;
+      border-radius: 50px;
+      margin: 15px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    }
+    button:hover {
+      transform: scale(1.15);
+    }
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 كل سنة وأنتِ أحلى 🎉</h1>
+    <h1 style="font-size:4.5rem;">يا جني 💖</h1>
+
+    <div class="cake">🎂</div>
+
+    <div class="message">
+      <p>عيد ميلاد سعيد يا أجمل جني في الدنيا ✨</p>
+      <p>ربنا يديكي كل الفرحة والحب والنجاح يا قمر 💕</p>
+    </div>
+
+    <button onclick="alert('🎊 مبروك يا جني! كل سنة وأنتِ بخير 💖')">ابعت تهنئة لجني</button>
+
+    <div style="margin-top:50px; font-size:3rem;">🎈💖🎈💖🎈💖🎈</div>
+  </div>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML =  ;
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 5 + 6) + 's';
+      document.body.appendChild(heart);
+      
+      setTimeout(() => heart.remove(), 14000);
+    }
+
+    setInterval(createHeart, 180);
+  </script>
+</body>
+</html>
